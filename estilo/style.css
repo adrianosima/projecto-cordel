@@ -1,0 +1,113 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: fonte2;
+    src: url('../fontes/fonte2/Sriracha-Regular.ttf');
+}
+
+@font-face {
+    font-family: fonte3;
+    src: url('../fontes/fonte3/PlaywriteNO-VariableFont_wght.ttf');
+}
+
+:root {
+    --fonte1: Verdana, Geneva, Tahoma, sans-serif;
+
+    --fonte2: fonte2;
+
+    --fonte3: fonte3;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-size: 1em;
+}
+
+html, body {
+    min-height: 100vh;
+    background-color: darkgray;
+    font-family: var(--fonte1);
+}
+
+header {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+header > h1 {
+    padding-top: 50px;
+    font-variant: small-caps;
+    font-family: var(--fonte2);
+    font-size: 10vh;   
+}
+
+header > p {
+    padding-bottom: 50px;
+}
+
+header a, footer a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+header a:hover, footer a:hover {
+    text-decoration: underline;
+}
+
+section {
+     padding-bottom: 10vh;
+     padding-top: 10vh;
+     line-height: 2em;
+     padding-left: 30px;
+     font-family: var(--fonte3);
+     font-size: 3.5vh;
+}
+
+section.normal {
+    background-color: #fff;
+    color: #000;
+}
+
+section.normal > p.parag1{
+    margin-bottom: 20px;
+}
+
+section.imagem {
+    background-color: #3c3939ff;
+    color: #fff;
+    box-shadow: 0px 0px 20px inset rgba(0, 0, 0, 0.18);
+    font-weight: bold;
+    background-size: cover;
+    background-attachment: fixed;
+
+}
+
+section.imagem > p {
+    display: inline-block;
+    background-color: #00000072;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+section.imagem1 {
+    background-image: url('../imagens/background001.jpg');
+    background-position: right center;
+
+}
+
+section.imagem2 {
+    background-image: url('../imagens/background002.jpg');
+    background-position: right center;
+     
+    
+}
+
+footer {
+    background-color: black;
+    color: #fff;
+    text-align: center;
+    padding: 16px;
+}
